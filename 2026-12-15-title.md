@@ -1,0 +1,6 @@
+---
+title: "MY FIRST BLOG"
+date: 2026-12-15
+---
+
+Type anything you want!
